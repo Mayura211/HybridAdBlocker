@@ -1,0 +1,62 @@
+! AdShield Hybrid built-in list (small starter set, edit or add your own in Filters).
+! Network rules apply only inside the built-in browser (Android gives no way to filter other apps' traffic without VPN/DNS/root).
+
+! --- Ad and ad-tech hosts (blocked together with their subdomains) ---
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adservice.google.com^
+||pagead2.googlesyndication.com^
+||amazon-adsystem.com^
+||adnxs.com^
+||taboola.com^
+||outbrain.com^
+||criteo.com^
+||criteo.net^
+||pubmatic.com^
+||rubiconproject.com^
+||openx.net^
+||adcolony.com^
+||applovin.com^
+||moatads.com^
+||smartadserver.com^
+||adsrvr.org^
+||casalemedia.com^
+||advertising.com^
+||adform.net^
+||mgid.com^
+||revcontent.com^
+||popads.net^
+||propellerads.com^
+||exoclick.com^
+||2mdn.net^
+
+! --- URL patterns ---
+/pagead/ads*
+/adserver/*
+/ads/banner*
+
+! --- Cosmetic rules (standard CSS only) ---
+##.adsbygoogle
+##ins.adsbygoogle
+##[id^="google_ads_iframe"]
+##[id^="div-gpt-ad"]
+##iframe[src*="doubleclick.net"]
+##iframe[src*="googlesyndication.com"]
+##.ad-banner
+##.ad-container
+##.ad-slot
+##.advert-banner
+##.sponsored-ad
+
+! --- App rules (accessibility module) ---
+! Format: app:<package>##text=<exact labels>;action=CLICK|SCROLL|DISMISS|DETECT
+! These match on visible text, so they depend on the app's language and version. Verify on your own device and edit as needed.
+
+! Skip / close controls (pressed only when the exact label is on screen)
+app:*##text=Close ad,Dismiss ad,Skip ad,Skip ads;action=CLICK
+app:com.google.android.youtube##text=Skip ads,Skip ad;action=CLICK
+
+! Sponsored labels in feeds. SCROLL is applied only when "Scroll past sponsored posts" is on; otherwise these are detect-only.
+app:com.facebook.katana##text=Sponsored;action=SCROLL
+app:com.instagram.android##text=Sponsored;action=SCROLL

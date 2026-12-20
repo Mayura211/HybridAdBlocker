@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdShield Hybrid</string>
+    <string name="tile_label">Ad blocking</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_setup">Setup needed</string>
+    <string name="tile_none">No modules on</string>
+
+    <string name="status_on">Protection is ON</string>
+    <string name="status_off">Protection is OFF</string>
+    <string name="status_partial">Partially active</string>
+    <string name="status_none">No modules enabled</string>
+    <string name="status_on_detail">Every enabled module is running.</string>
+    <string name="status_off_detail">Nothing is scanned, hidden or blocked. Your connection is untouched.</string>
+    <string name="status_none_detail">Switch on at least one module below.</string>
+
+    <string name="modules_title">Protection modules</string>
+    <string name="mod_a11y">Accessibility detection</string>
+    <string name="mod_a11y_hint">Looks for ad labels and skip or close buttons in other apps and acts on them only when a rule matches.</string>
+    <string name="mod_browser">Browser filtering</string>
+    <string name="mod_browser_hint">Blocks ad requests and hides ad elements inside the built-in browser.</string>
+    <string name="mod_aggressive">Scroll past sponsored posts</string>
+    <string name="mod_aggressive_hint">Scrolls the feed past items matched by scroll rules. Off by default because it moves your screen.</string>
+    <string name="module_state">Permission: %1$s. %2$s</string>
+    <string name="perm_granted">granted</string>
+    <string name="perm_missing">not granted</string>
+    <string name="btn_a11y_settings">Accessibility setup</string>
+    <string name="btn_open_browser">Open browser</string>
+    <string name="btn_filters">Filters</string>
+    <string name="btn_reset">Reset stats</string>
+    <string name="btn_about">Limits</string>
+
+    <string name="stats_title">Statistics (stored on this device only)</string>
+    <string name="stat_detected_label">Detected</string>
+    <string name="stat_hidden_label">Hidden or blocked</string>
+    <string name="stat_breakdown">UI ads hidden: %1$s of %2$s detected\nBrowser requests blocked: %3$s\nPage elements hidden: %4$s\nActions that could not be verified (not counted): %5$s</string>
+    <string name="data_saved">Data saved: unavailable. Android does not report the size of blocked ads here, so no estimate is shown.</string>
+    <string name="engine_loading">Filter rules are loading…</string>
+    <string name="engine_ready">Rules loaded: %1$s network, %2$s cosmetic, %3$s app rules. %4$s lines unsupported and ignored.</string>
+    <string name="activity_title">Recent activity</string>
+    <string name="no_activity">No activity yet.</string>
+
+    <string name="reset_title">Reset statistics?</string>
+    <string name="reset_message">This clears the counters and the activity log on this device.</string>
+    <string name="reset_confirm">Reset</string>
+
+    <string name="perm_title">Accessibility permission</string>
+    <string name="perm_message">Accessibility detection needs the AdShield Hybrid accessibility service.\n\nWhat it reads: the on-screen text, descriptions and IDs of the app you are using, to find ad labels and skip or close buttons.\n\nWhat it does not do: it never records or stores screen content, has no network access of its own, and sends nothing anywhere.\n\nTurn it on in Accessibility settings. On Android 13 and newer, an app installed outside the Play Store may show \"Restricted setting\": open App info, tap the three-dot menu, choose \"Allow restricted settings\", then try again.</string>
+    <string name="perm_open">Accessibility settings</string>
+    <string name="perm_app_info">App info</string>
+    <string name="perm_not_now">Not now</string>
+    <string name="a11y_description">Detects ad labels and skip or close buttons in the app on screen and hides them when a rule matches. Screen content is processed on the device and never stored or sent anywhere.</string>
+
+    <string name="about_title">What this app can and cannot do</string>
+    <string name="about_message">Without VPN, DNS or root, Android does not let one app block another app\'s network traffic. So:\n\n• Built-in browser: real request blocking and page cosmetic filtering.\n• Other apps (YouTube, Facebook, Instagram and so on): best-effort. The service finds ad labels and skip or close buttons visible on screen. It can press a skip or close button, or scroll past a labelled item, and counts an ad as hidden only after checking that it really disappeared. Video ads and ads without a readable label cannot be detected.\n• Chrome and other browsers: their web content is not filterable by this app. Use the built-in browser.\n• Rules for specific apps may stop matching when those apps update. You can edit them in Filters.\n\nPermissions: Accessibility (explained when you enable it) and Internet (built-in browser only).</string>
+
+    <string name="filters_title">Filters</string>
+    <string name="list_builtin">Built-in list</string>
+    <string name="delete">Delete</string>
+    <string name="delete_list_title">Delete filter list?</string>
+    <string name="delete_list_message">Remove %1$s from this device?</string>
+    <string name="btn_import">Import list</string>
+    <string name="btn_export">Export</string>
+    <string name="user_rules_title">My rules</string>
+    <string name="user_rules_hint">One rule per line. Examples:\n||ads.example.com^\nexample.com##.banner\napp:com.example.app##text=Skip ad;action=CLICK</string>
+    <string name="btn_save_rules">Save rules</string>
+    <string name="rules_saved">Rules saved</string>
+    <string name="import_done">List imported</string>
+    <string name="export_done">Filters exported</string>
+    <string name="rules_summary">%2$d network, %3$d cosmetic and %4$d app rules loaded from %1$d lines. %5$d lines are unsupported syntax and are ignored.</string>
+    <string name="syntax_help">Supported: ||host^ and URL patterns with * wildcards, @@ exceptions, the third-party option, standard CSS cosmetic rules, and app: rules (text, desc, id, class, action = CLICK, SCROLL, DISMISS or DETECT). Regex rules and procedural filters are not supported.</string>
+
+    <string name="browser_title">Browser</string>
+    <string name="browser_banner_on">Protection on. This page: %1$d requests blocked, %2$d elements hidden</string>
+    <string name="browser_banner_off">Protection is off. This page is not being filtered.</string>
+</resources>

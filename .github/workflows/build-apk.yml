@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: HybridAdBlocker_updated/HybridAdBlocker
+        working-directory: HybridAdBlocker_hardened/HybridAdBlocker
 
     steps:
       - name: Checkout source
@@ -25,7 +25,7 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: gradle
-          cache-dependency-path: HybridAdBlocker_updated/HybridAdBlocker/**/*.gradle*
+          cache-dependency-path: HybridAdBlocker_hardened/HybridAdBlocker/**/*.gradle*
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
@@ -45,7 +45,7 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: HybridAdBlocker-debug-apk
-          path: HybridAdBlocker_updated/HybridAdBlocker/app/build/outputs/apk/debug/app-debug.apk
+          name: HybridAdBlocker-hardened-debug-apk
+          path: HybridAdBlocker_hardened/HybridAdBlocker/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
